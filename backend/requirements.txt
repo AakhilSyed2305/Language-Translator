@@ -1,0 +1,21 @@
+# Web framework
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+python-multipart>=0.0.12,<1.0.0
+pydantic>=2.9.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# AI Translation & Text Intelligence — Google Gemini (official SDK)
+google-genai>=1.0.0
+
+# Speech-to-Text — OpenAI Whisper (requires FFmpeg installed on system PATH)
+openai-whisper>=20240930
+torch>=2.2.0
+numpy>=1.24.0
+
+# Text-to-Speech — Microsoft Edge Neural Voices
+edge-tts>=6.1.19
+
+# Optional enhancements (uncomment if desired):
+# silero-vad>=5.1.2     # Neural VAD (falls back cleanly to adaptive energy VAD)
+# symspellpy>=6.7.7     # Fast offline English spelling lookup
