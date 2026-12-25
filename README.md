@@ -1,4 +1,5 @@
 # Translator by Aakhil Syed — AI Speech & Text Translator
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=vercel)](https://language-translator-green-five.vercel.app)
 
 A complete, full-stack multilingual translation web application built with **React + Vite + Tailwind CSS + Framer Motion** on the frontend and **FastAPI + Google Gemini + OpenAI Whisper + Microsoft Edge TTS** on the backend.
 
